@@ -23,10 +23,12 @@ class customManage:
 
         return value
 if __name__ == "__main__":
+    # psotive step
     obj = customManage(1, 10, 2)
     for num in obj:
         print(num)
 
+    # negative step
     obj2 = customManage(1,10,-2)
 
     for num in obj2:
